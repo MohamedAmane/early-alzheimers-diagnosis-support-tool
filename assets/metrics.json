@@ -1,0 +1,193 @@
+{
+  "split": {
+    "train_slices": 38247,
+    "test_slices": 9333,
+    "train_subjects": 161,
+    "test_subjects": 39,
+    "train_subjects_per_class": {
+      "CDR 0 (non-demented)": 90,
+      "CDR 0.5 (very mild)": 51,
+      "CDR >= 1 (mild/moderate)": 20
+    },
+    "test_subjects_per_class": {
+      "CDR 0 (non-demented)": 29,
+      "CDR 0.5 (very mild)": 7,
+      "CDR >= 1 (mild/moderate)": 3
+    },
+    "test_slices_per_class": {
+      "CDR 0 (non-demented)": 6893,
+      "CDR 0.5 (very mild)": 1708,
+      "CDR >= 1 (mild/moderate)": 732
+    }
+  },
+  "Random Forest": {
+    "accuracy": 0.7118,
+    "macro_f1": 0.3636,
+    "per_class": {
+      "CDR 0 (non-demented)": {
+        "precision": 0.7908,
+        "recall": 0.9167,
+        "f1-score": 0.8491
+      },
+      "CDR 0.5 (very mild)": {
+        "precision": 0.2338,
+        "recall": 0.1815,
+        "f1-score": 0.2044
+      },
+      "CDR >= 1 (mild/moderate)": {
+        "precision": 0.875,
+        "recall": 0.0191,
+        "f1-score": 0.0374
+      }
+    },
+    "roc_auc": {
+      "CDR 0 (non-demented)": 0.8272,
+      "CDR 0.5 (very mild)": 0.7059,
+      "CDR >= 1 (mild/moderate)": 0.9172
+    },
+    "confusion_matrix": [
+      [
+        6319,
+        574,
+        0
+      ],
+      [
+        1396,
+        310,
+        2
+      ],
+      [
+        276,
+        442,
+        14
+      ]
+    ],
+    "top_10_features": [
+      [
+        "MMSE",
+        0.0669
+      ],
+      [
+        "nWBV",
+        0.0362
+      ],
+      [
+        "Age",
+        0.0209
+      ],
+      [
+        "eTIV",
+        0.014
+      ],
+      [
+        "Sex",
+        0.0025
+      ],
+      [
+        "img_1230",
+        0.0025
+      ],
+      [
+        "img_1594",
+        0.0025
+      ],
+      [
+        "img_756",
+        0.0025
+      ],
+      [
+        "img_435",
+        0.0024
+      ],
+      [
+        "img_475",
+        0.0022
+      ]
+    ]
+  },
+  "XGBoost": {
+    "accuracy": 0.7791,
+    "macro_f1": 0.6965,
+    "per_class": {
+      "CDR 0 (non-demented)": {
+        "precision": 0.8891,
+        "recall": 0.8517,
+        "f1-score": 0.87
+      },
+      "CDR 0.5 (very mild)": {
+        "precision": 0.3953,
+        "recall": 0.3911,
+        "f1-score": 0.3932
+      },
+      "CDR >= 1 (mild/moderate)": {
+        "precision": 0.7038,
+        "recall": 1.0,
+        "f1-score": 0.8262
+      }
+    },
+    "roc_auc": {
+      "CDR 0 (non-demented)": 0.8976,
+      "CDR 0.5 (very mild)": 0.7705,
+      "CDR >= 1 (mild/moderate)": 0.9811
+    },
+    "confusion_matrix": [
+      [
+        5871,
+        1022,
+        0
+      ],
+      [
+        732,
+        668,
+        308
+      ],
+      [
+        0,
+        0,
+        732
+      ]
+    ],
+    "top_10_features": [
+      [
+        "img_1916",
+        0.0632
+      ],
+      [
+        "MMSE",
+        0.0599
+      ],
+      [
+        "img_1099",
+        0.05
+      ],
+      [
+        "img_537",
+        0.036
+      ],
+      [
+        "img_706",
+        0.0345
+      ],
+      [
+        "img_1667",
+        0.0344
+      ],
+      [
+        "img_1711",
+        0.0297
+      ],
+      [
+        "img_1360",
+        0.0293
+      ],
+      [
+        "img_263",
+        0.0276
+      ],
+      [
+        "img_1349",
+        0.0257
+      ]
+    ]
+  }
+}

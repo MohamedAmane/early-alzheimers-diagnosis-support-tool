@@ -1,0 +1,15 @@
+# Tested with Python 3.10.11 on Windows 11 (TensorFlow 2.10 is the last release with native Windows GPU support)
+tensorflow==2.10.0
+numpy==1.26.4
+pandas==2.0.3
+scikit-learn==1.3.2
+xgboost==3.1.2
+opencv-python==4.11.0.86
+matplotlib==3.10.7
+seaborn==0.13.2
+tqdm==4.67.1
+joblib==1.5.2
+# Only needed for notebooks/experiments/3_smote_4_classes.ipynb
+imbalanced-learn==0.11.0
+# Only needed to run the notebooks
+ipykernel==7.1.0
